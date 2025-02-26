@@ -46,4 +46,3 @@ The string table contains the number of strings in the string table followed by 
 |-|-|-|-|
 |String Count|2 bytes|int16|Amount of strings
 |String Indices|2 \* {String Count} bytes|int16 array|Starting indices of each string
-|Payload|Variable|binary|Raw file data
