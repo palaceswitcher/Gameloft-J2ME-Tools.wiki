@@ -50,7 +50,7 @@ Bitmaps are palette-indexed, and can be 1-bit, 2-bit, 4-bit, or 8-bit in depth. 
 `0x0400`: 2-bit (Uncompressed)  
 `0x0200`: 1-bit (Uncompressed)  
 `0x5602`: 8-bit (Uncompressed)  
-`0x56F2`: 8-bit (RLE Compressed)
+`0x56F2`: 8-bit (RLE Compressed)  
 `0x27F1`: 7-bit (RLE Compressed)
 
 ## RLE Format 1
