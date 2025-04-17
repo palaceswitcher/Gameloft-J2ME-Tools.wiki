@@ -26,7 +26,7 @@ Graphics are typically represented as optionally compressed, indexed bitmaps wit
 |Bit Depth|2 bytes|int16|The bitmap format of the sprite (see [below](#bitmap-format-codes))
 |Bitmap Data|variable|Minimal Pack|Bitmap data, stored as a minimal pack (see [here](https://github.com/palaceswitcher/Gameloft-J2ME-Tools/wiki/Asset-Pack-Format#minimal-size-format))
 
-### Sprite Definition
+### Subsprite Definition
 
 - `0x0`: Dimensions Index
 - `0x1`: X Position in image
