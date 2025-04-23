@@ -1,8 +1,51 @@
-# Gameloft J2ME Graphics Format
+# Gameloft BSprite Format
 
-*Last updated 2025-4-9*
+**THIS DOCUMENT IS CURRENTLY UNFINISHED & MESSY**
 
-Graphics are typically represented as optionally compressed, indexed bitmaps with palettes that can be one of 4 color formats: ARGB8888, ARGB4444, ARGB1555, or RGB565. The bitmaps themselves can be either 1-bit, 2-bits, 4-bits or 8-bits in depth, and can either be stored raw or compressed via RLE (7-bit or 8-bit only). The size of the palette is dependent on the bit depth of the bitmap, with the amount of colors per palette being 2 to the power of the bit width.
+*Last updated 2025-4-23*
+
+Gameloft generally used the BSprite format for their games, and were created with [AuroraGT](https://github.com/SmithGoll/dia_data/tree/main/AuroraGT), which is the source of most of this documentation. This document goes over BSprite v3 in particular.
+
+BSprites contain both bitmap sprite data and animation data. Bitmap data can be represented as either indexed or direct pixel data of varying bit depth and can optionally be compressed with RLE.
+
+## Color Formats
+
+These are the formats colors can be represented with. 
+
+- RGBA8888 (4 bytes per color)
+- RGB888 (3 bytes per color, no alpha, not supported by all games)
+- RGB444 (2 bytes per color
+- ARGB1555 (2 bytes per color)
+- RGB565 (2 bytes per color, no alpha)
+- RGB332 (1 byte per color, no alpha, not supported by all games)
+
+## Data Formats
+
+These are all the possible representations of bitmap data. Please note that many of these may be unsupported by certain games as implementations of this format may be cut down for the game's needs. Unattested formats are formats that do not have known use in a game and don't have known identifiers (SEE BELOW, [ADD LINK]).
+
+|Format|Depth|Attested|
+|-|-|-|
+|1-bit indexed|1 bit per pixel|Yes
+|2-bit indexed|2bpp|Yes
+|3-bit indexed|3bpp|No
+|4-bit indexed|4bpp|Yes
+|5-bit indexed|5bpp|No
+|6-bit indexed|6bpp|No
+|7-bit indexed|7bpp|No
+|8-bit indexed|8bpp|Yes
+|6-bit indexed RLE|6bpp, RLE-compressed|No
+|7-bit indexed RLE|7bpp, RLE-compressed|Yes
+|8-bit indexed RLE|8bpp, RLE-compressed|Yes
+|6-bit alpha + 8-bit indexed RLE|8bpp, RLE-compressed|No
+|7-bit alpha + 8-bit indexed RLE|8bpp, RLE-compressed|Unknown
+|8-bit alpha + 8-bit indexed RLE|8bpp, RLE-compressed|Unknown
+|5-bit alpha + 3-bit indexed|8bpp|No
+|3-bit alpha + 5-bit indexed|8bpp|No
+|8-bit alpha + 6-bit indexed|16bpp?|No
+|8-bit alpha + 7-bit indexed|16bpp?|No
+|8-bit alpha + 8-bit indexed|16bpp?|No
+|Raw|8bpp?|Unknown
+|GIF Data|N/A|No
 
 ## Structure
 
