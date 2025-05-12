@@ -62,7 +62,6 @@ Frame Module Count|2 bytes|int16|
 Frame Modules|4 * {Frame Modules}|struct array|[Format](#frame-module-format)
 Frame Count|2 bytes|int16|
 Frames|4 * {Frame Count} bytes|struct array|[Format](#frame-format)
-Frame Rect Count|2 bytes|int16|
 Frame Rects|4 * {Frame Rect Count}|struct array|[Format](#frame-rect-format)
 Animation Frame Count|2 bytes|int16|
 Animation Frames|5 * {Animation Frame Count} bytes|struct array|[Format](#animation-frame-format)
