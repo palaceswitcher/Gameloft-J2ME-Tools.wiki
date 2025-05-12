@@ -133,20 +133,20 @@ First Animation Frame Index|2 bytes|int16
 
 Bitmaps are palette-indexed, and can be 1-bit, 2-bit, 4-bit, or 8-bit in depth. They can be either raw or compressed via RLE, with RLE compression being exclusive to the 8-bit format.
 
-## RLE Format 1
+### RLE Format 1
 
 RLE consists of sets of repeat tags occasionally interrupted by "stop" tags that are followed by a specified length of uncompressed bytes. The only distinction between the two is that "stop" tags have their 7th bit set, so a certain value can only repeat with one tag 127 times and only 127 uncompressed bytes can repeat after a tag. The count values for both is equal to the tag value itself, minus the 7th bit.
 
-### RLE Format 1 Example
+#### RLE Format 1 Example
 
 Compressed: `04 1C 82 23 22`  
 Uncompressed: `1C 1C 1C 1C 23 22`
 
-## RLE Format 2
+### RLE Format 2
 
 This is essentially a more limited, inverted version of the previous format. All bytes are assumed to be uncompressed, and are interrupted by occasional RLE tags that have their 7th bit set. This does not allow values over 128 for bitmap data, since they are treated as RLE tags, so this format effectively makes bitmaps 7-bit.
 
-### RLE Format 2 Example
+#### RLE Format 2 Example
 
 Compressed: `14 5A 28 85 34 06`  
 Compressed: `14 5A 28 34 34 34 34 34 06`
