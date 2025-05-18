@@ -2,7 +2,7 @@
 
 **THIS DOCUMENT IS CURRENTLY UNFINISHED & MESSY**
 
-*Last updated 2025-5-12*
+*Last updated 2025-5-18*
 
 Gameloft generally used the BSprite format for their games, and were created with [AuroraGT](https://github.com/SmithGoll/dia_data/tree/main/AuroraGT), which is the source of most of this documentation. This document goes over BSprite v3 in particular.
 
@@ -78,17 +78,17 @@ Bitmap Data|variable|Minimal Pack|Bitmap data, stored as a minimal pack (see [he
 
 Field|Size|Type
 -|-|-
-Width|1 byte|int8
-Height|1 byte|int8
+Width|1 byte|uint8
+Height|1 byte|uint8
 
 ### Frame Module Format
 
 Field|Size|Type
 -|-|-
 Module Index|1 byte|uint8
-X Position|1 byte|int8
-Y Position|1 byte|int8
-Transformation Flags|1 byte|int8
+X Position|1 byte|uint8
+Y Position|1 byte|uint8
+Transformation Flags|1 byte|uint8
 
 #### Transformation Flag
 
@@ -106,20 +106,20 @@ First Frame Module Index|2 bytes|int16
 
 Field|Size|Type
 -|-|-
-X Position|1 byte|int8
-Y Position|1 byte|int8
-Width|1 byte|int8
-Height|1 byte|int8
+X Position|1 byte|uint8
+Y Position|1 byte|uint8
+Width|1 byte|uint8
+Height|1 byte|uint8
 
 ### Animation Frame Format
 
 Field|Size|Type
 -|-|-
 Frame Index|1 byte|uint8
-Display Time|1 byte|int8
-X Offset|1 byte|int8
-Y Offset|1 byte|int8
-Flags|1 byte|int8
+Display Time|1 byte|uint8
+X Offset|1 byte|uint8
+Y Offset|1 byte|uint8
+Flags|1 byte|uint8
 
 ### Animation Format
 
