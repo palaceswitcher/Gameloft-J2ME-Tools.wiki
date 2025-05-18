@@ -86,8 +86,8 @@ Height|1 byte|uint8
 Field|Size|Type
 -|-|-
 Module Index|1 byte|uint8
-X Position|1 byte|uint8
-Y Position|1 byte|uint8
+X Position|1 byte|int8
+Y Position|1 byte|int8
 Transformation Flags|1 byte|uint8
 
 #### Transformation Flag
@@ -117,8 +117,8 @@ Field|Size|Type
 -|-|-
 Frame Index|1 byte|uint8
 Display Time|1 byte|uint8
-X Offset|1 byte|uint8
-Y Offset|1 byte|uint8
+X Offset|1 byte|int8
+Y Offset|1 byte|int8
 Flags|1 byte|uint8
 
 ### Animation Format
